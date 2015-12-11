@@ -29,8 +29,8 @@ These actions really are useful when you have to do specific admin operations ma
  * Create/replace/remove people relationships with different CIs
 * Remedy development objects operations - The actions from this area are able to export and import workflow definitions in standard format and also binary format. More than this, AREasy is able to extend the manipulation actions to the field level (but in binary format) and you’ll be able to transfer one or more fields (and other workflow objects) from one server to another.
  * Specific system administration operations – The runtime include pre-prepared actions for AR System services administration like:
-        arsystem service monitor
-        email engine monitor
-        license usage monitor and reporting
+   * arsystem service monitor
+   * email engine monitor
+   * license usage monitor and reporting
 
-Additionally, AREasy provides wrappers that can connect and read data from different data-sources and then to can call specific actions that will use extracted data from sources to compose the complete command. The most advanced wrapper is an AREasy module called Advanced Automation Runtime that has a GUI and related workflow developed as a Remedy deployable application. 
+Additionally, AREasy provides wrappers that can connect and read data from different data-sources and then to can call specific actions that will use extracted data from sources to compose the complete command. In addition, AREasy includes an advanced wrapper that makes possible to manage AREasy actions and to execute them using a specific GUI and related workflow developed as a Remedy deployable application. 
