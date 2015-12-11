@@ -1,5 +1,3 @@
-# Architecture
-
 The most tangible outcome of **AREasy** is a bunch of some workflow operations (called actions) that could be executed from command line or using Remedy workflow objects, to manage server workflows (data and definitions), to maintain foundation data for ITSM suite and CMDB data (CIs and related details/relationships) and to perform common administrative activities related with BMC Remedy AR System server. Additionally, AREasy Runtime is providing a simplified Java API to create ARS plugins, hosted and executed by AREasy server but called from Remedy workflows. This is possible because AREasy is delivering generic plugins that could enables communication between AREasy plugins and Remedy workflow:
 
 * **FILTERAPI** plugin which provides a common I/O channel to call (synchronous and asynchronous) and receive output from external processes and workflows implemented outside of Remedy.
